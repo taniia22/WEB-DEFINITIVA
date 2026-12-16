@@ -37,10 +37,23 @@ img {
 	height: auto;
 	display: block;
 	padding: 40px;
+	margin: 0 auto;
 }
 
 * { 
 	box-sizing: border-box;
+}
+
+.boton {
+  background-color: #2563eb;
+  color: #ffffff;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.boton:hover {
+  	background-color: pinck;
+  	transform: translateY(-2px);
+  	cursor: pointer;
 }
 
 tarjetas {
